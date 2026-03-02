@@ -1,0 +1,106 @@
+* {
+  font-family: "JetBrainsMono Nerd Font";
+  border-radius: 8;
+  font-size: 13px;
+  padding: 0px;
+  background: transparent;
+}
+
+window#waybar {
+  background-color: rgba(102, 100, 108, 0.8);
+  border-radius: 14px;
+  padding: 0px;
+  border-color: #d8d8d8;
+  border-style: solid;
+  border-width: 2px;
+}
+
+#battery,
+#network,
+#clock,
+#custom-applauncher,
+#tray,
+#workspaces,
+#pulseaudio {
+  background-color: rgba(45, 52, 57, 0.3);
+  color: #d8d8d8;
+
+  margin: 6px;
+  margin-right: 0px;
+  padding: 2px 8px;
+  border-radius: 8px;
+
+  border-style: solid;
+  border-color: #d8d8d8;
+  border-width: 2px;
+
+  transition-duration: 120ms;
+}
+
+#clock {
+  margin-right: 6px;
+}
+
+#clock:hover,
+#pulseaudio:hover,
+#custom-applauncher:hover {
+  background-color: rgba(45, 52, 57, 0.9);
+  color: #d8d8d8;
+  transition: ease-in-out 300ms;
+}
+
+#custom-applauncher {
+  font-weight: bold;
+  transition: ease-in-out 300ms;
+  padding: 0px 25px 0px 25px;
+}
+
+#tray menu {
+  background-color: #292f2e;
+  color: #d8d8d8;
+  padding: 4px;
+}
+#tray menu menuitem {
+  background-image: linear-gradient(to bottom, #2d3439 100%);
+  margin: 3px;
+  color: #d8d8d8;
+  border-radius: 4px;
+  border-style: solid;
+  border-color: #2d3439;
+}
+#tray menu menuitem:hover {
+  background-image: linear-gradient(to bottom, #2d3439 100%);
+  color: #66646c;
+  font-weight: bold;
+}
+
+#workspaces button {
+  transition-duration: 100ms;
+  all: initial;
+  min-width: 0;
+  font-weight: bold;
+  color: #2d3439;
+  margin-right: 0.2cm;
+  margin-left: 0.2cm;
+}
+
+#workspaces button:hover {
+  transition-duration: 120ms;
+  color: #d8d8d8;
+  font-weight: bold;
+}
+#workspaces button.focused,
+#workspaces button.active {
+  color: #d8d8d8;
+  font-weight: bold;
+}
+#workspaces button.urgent {
+  color: #fcb167;
+}
+
+#battery.warning,
+#battery.critical,
+#battery.urgent {
+  color: #1d2021;
+  background-color: #fc4649;
+}
